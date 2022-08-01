@@ -28,7 +28,7 @@
 * There will be some type of visual indication showing successful log out.
 * Once logged out, user will be redirected to home page.
 
-# 5. Business
+# 5. Business (CRUD)
 > **CREATE: As a logged in user I want to create new business so the world can see my business**
 * When logged in there should be a button somewhere on the navigation bar for me to click to create new business
 * The button should take me to some type of form to create business.
@@ -38,7 +38,7 @@
 > **DELETE: As as a logged in user I want to be able to delete any of my business easily.**
 
 
-# 6. Reviews
+# 6. Reviews (CRUD)
 > **CREATE: As a logged in user I should be able to post reviews on any business to further express my opinion or to just say hello.**
 * There should be some type of `Review/Comment` button attached to the business that I can click on that will bring up some type of text area field and a `Submit` button for when I am done inputting my comment.
 > **READ: As a logged in user I should be able to clearly see reviews on a business' page.**
