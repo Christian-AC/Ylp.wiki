@@ -35,6 +35,7 @@
 | userId         | integer   | not null, foreign key | 
 | businessId     | integer   | not null, foreign key | 
 | content        | varchar   | not null              |
+| rating         | integer   | not null              |
 | createdAt      | timestamp | not null              |
 | updatedAt      | timestamp | not null              |
 
